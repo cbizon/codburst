@@ -1,0 +1,49 @@
+You are an expert at transcribing handwritten documents into structured data. The attached PDF is a scanned field data sheet used by a wildlife biologist to record fish population surveys. Pages may be pre-printed forms filled in by hand, handwritten cards, typed species lists, or free-form notes — or any combination thereof.
+
+Your task is to extract all content from every page and return it as a single valid JSON object. The JSON structure should mirror the structure of the forms themselves — use the printed field labels as keys, preserve the nesting of sections as they appear on the form, and represent each page separately.
+
+## General transcription rules
+
+- Transcribe only what is written; do not infer or guess values that are absent.
+- Leave a field as an empty string "" if it was left blank on the form.
+- Text associated with a form field may appear on the line, above it, below it, or to the side — include all of it in the field value.
+- A caret (^) or connecting line on the form indicates a continuation of a response; treat the continued text as part of the same field.
+- Crossed-out or scribbled-out text should be ignored.
+- If a field contains two values (e.g. start/end coordinates or two time intervals), separate them with " / ".
+- Respond with JSON only — no markdown fences, no commentary outside the JSON object.
+
+## Page structure
+
+Represent each page as a separate key: `"page_1"`, `"page_2"`, etc. For each page:
+
+- **Structured form** — Use the printed field labels as JSON keys, preserving any logical groupings or sections as nested objects. Transcribe exactly what is written into the values.
+- **Species list or tally** — Represent as a JSON array of objects, one per species or entry, with keys for whatever columns are present (e.g. number, name, count, notes).
+- **Free-form notes** — Transcribe as a string under the key `"text"`.
+- **Mixed** — Use a JSON object with separate keys for each portion.
+
+## Hints for common form types encountered in this collection
+
+These forms recur frequently — use the printed labels as keys exactly as they appear:
+
+**NCSM Aquatic/Marine Field Data Sheet** — Sections include: DATE, TIME, FIELD#, REGIONAL DATA (with freshwater and marine subsections), LOCALE DATA/COLLECTING INFORMATION, ECOLOGICAL DATA, ACC.#, ADD. NOTES/SPECIES LISTS ETC. on back. Notes on specific fields:
+- DATE: usually DD MMM YYYY
+- TIME: usually a 24-hour range e.g. "0830-1100"; two intervals → separate with " / "
+- FIELD#: format WCS-NNNN
+- LOCALITY: spans two printed lines; include both
+- LAT/LONG: usually 5 decimal places; two values (start/end) → separate with " / "
+- METHOD CAPTURE: may have text above and below the line; common values include "seine" (with length), "electrofishing boat", "backpack electrofisher", "angling"
+- STREAM WIDTH / MAX DEPTH: values often written above the line; usually in meters ("m" or "mt")
+- CURRENT: common values "fast", "moderate", "sluggish" (often abbreviated)
+- SALINITY: qualitative only (e.g. "slight")
+
+**W.C. Starnes Collections card** — A summary card with fields such as: Coll. Act.#, Continent, Country, Drainage/System/Subsyst., Ocean-Region/Const., ST, Co, Locality, Date, Time, Coll'rs, Method, H2O Temp, Current, Width, Depth, Color, Substrate, Veget., Environs, Comments.
+
+**Species list card** — Typically a numbered list with species name, count, and notes columns.
+
+## TRANSCRIPTION NOTES
+
+Include a `"TRANSCRIPTION NOTES"` key at the top level. Do not leave it blank unless everything was perfectly legible. Record:
+- Fields where you were uncertain about the reading.
+- Handwritten text that could not be associated with a specific form field.
+- Legibility issues (smearing, overwriting, ambiguous characters).
+- The form type identified on each page.

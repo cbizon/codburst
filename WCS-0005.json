@@ -1,0 +1,80 @@
+{
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "3 Apr 1969",
+      "TIME": "",
+      "FIELD#": "UCS5-0005",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "N. Am",
+          "PRINCIPAL DRAINAGE BASIN": "Miss.",
+          "RIVER SUBBASINS": "Ohio/Tenn / Little Tenn",
+          "COUNTRY": "USA",
+          "ST/PROV.": "TN"
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "",
+          "ST/PROV.": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "Monroe",
+        "MAP SHEET": "C",
+        "LOCALITY": "Citico Cr. ca. 1 mi. above mouth w/ Little Tennessee R. ca 16 mi E Madisonville",
+        "LAT": "35.5873 N",
+        "LONG": "84.046 W",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "",
+        "COLLECTORS": "W.C. Starnes, D.B. Stiney, R. Stiles",
+        "METHOD CAPTURE": "",
+        "DEPTH CAPTURE": "",
+        "PRESERVATIVE": ""
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "ten large upland creek",
+        "ELEV.": "",
+        "STREAM WIDTH": "20-30",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "gravel etc.",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "* This area now impounded. L. append. = 2 (from spawning clubs)"
+    }
+  },
+  "additional_pages": {
+    "page_2": {
+      "W.C. STARNES COLLECTIONS": {
+        "Coll#": "0005",
+        "Drainage/System": "Tenn./L. Tenn.",
+        "St/Co.": "St/TN/Co. Monroe",
+        "Locality": "Citico Cr. ca 1 mi. above mouth",
+        "Date": "3 Apr. 1969",
+        "Time": "",
+        "Coll'rs": "W.C. Starnes, D.B. Stiney, R. Stiles",
+        "Method": "",
+        "H2O Temp.": "",
+        "Current": "",
+        "Width": "",
+        "Depth": "",
+        "Substrate": "",
+        "Veget.": "",
+        "Color": "",
+        "Shore": "",
+        "Comments": "lampreys spawning L. append. / 2 (species list attached)"
+      }
+    }
+  },
+  "TRANSCRIPTION NOTES": "Legibility issues included several handwritten fields, such as 'large' in 'GENERAL HABITAT', which was slightly difficult to read but appears correct. The abbreviation 'L. append.' is assumed to refer to Lampetra appendix given context but transcribed exactly as written. The phrase 'ten large upland creek' in GENERAL HABITAT may actually be 'in large upland creek,' but handwriting is ambiguous. 'Page 2' assessed as a structured collection summary card typical for this type of field collection; extraneous data such as '(species list attached)' are listed as part of 'Comments.' No unstructured notes or illegible text detected, minor overwriting but nothing omitted."
+}
